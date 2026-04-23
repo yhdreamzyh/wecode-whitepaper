@@ -1,0 +1,2 @@
+﻿This repository contains a GitHub-formatted export of the source document docs/source/github.docx.
+Please review branding, benchmark claims, and external links before broad public distribution.
